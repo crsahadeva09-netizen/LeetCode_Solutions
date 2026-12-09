@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0043-multiply-strings) |
 | [0367-valid-perfect-square](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0415-add-strings) |
@@ -331,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0029-divide-two-integers) |
 | [0078-subsets](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0191-number-of-1-bits) |
 ## Database
