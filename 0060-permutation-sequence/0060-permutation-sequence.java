@@ -1,39 +1,36 @@
 class Solution {
-    public String swap(String str,int i,int j){
-
-        StringBuilder sb = new StringBuilder(str);
-        char temp = sb.charAt(i);
-        sb.setCharAt(i, sb.charAt(j));
-        sb.setCharAt(j, temp);
-        return sb.toString();
-
-    }
-    public void permute(String str,int i, ArrayList<String> arr){
-        if(i==str.length()){
-            arr.add(str);
-            return ;
-        }
-
-        for(int j=i; j<str.length(); j++){
-            str = swap(str, i, j);
-            permute(str,i+1,arr);
-            str = swap(str, i, j);
-        }
-
-    }
     public String getPermutation(int n, int k) {
 
-        StringBuilder str = new StringBuilder("");
+        StringBuilder ans = new StringBuilder();
 
-        for(int i=1; i<=n; i++){
-            str.append(i);
+        ArrayList<Integer> numbers = new ArrayList<>();
+
+        for (int i = 1; i <= n; i++) {
+            numbers.add(i);
         }
 
-        ArrayList<String> arr = new ArrayList<>();
+        int[] fact = new int[n + 1];
+        fact[0] = 1;
 
-        permute(str.toString(), 0, arr);
-        Collections.sort(arr);
-        return arr.get(k-1);
+        for (int i = 1; i <= n; i++) {
+            fact[i] = fact[i - 1] * i;
+        }
 
+        k--;
+
+        for (int remaining = n; remaining >= 1; remaining--) {
+
+            int blockSize = fact[remaining - 1];
+
+            int index = k / blockSize;
+
+            ans.append(numbers.get(index));
+
+            numbers.remove(index);
+
+            k = k % blockSize;
+        }
+
+        return ans.toString();
     }
 }
