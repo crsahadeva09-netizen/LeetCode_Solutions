@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0029-divide-two-integers](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0043-multiply-strings) |
+| [0060-permutation-sequence](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0060-permutation-sequence) |
 | [0367-valid-perfect-square](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0060-permutation-sequence](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/0060-permutation-sequence) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/crsahadeva09-netizen/LeetCode_Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Binary Indexed Tree
 |  |
